@@ -2,7 +2,7 @@
   "id": "WorkshopMachine",
   "name": "Machine",
   "author": "jhonf441",
-  "version": "1.20.1",
+  "version": "1.20.2",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/jhonf441/WorkshopMachine",
   "tags": [
@@ -20,9 +20,9 @@
     "permissions.json"
   ],
   "dwcFiles": [
-    "css/WorkshopMachine.79ffeb6f.css",
-    "css/WorkshopMachine.79ffeb6f.css.gz",
-    "js/WorkshopMachine.e8676f88.js",
-    "js/WorkshopMachine.e8676f88.js.gz"
+    "css/WorkshopMachine.664684b5.css",
+    "css/WorkshopMachine.664684b5.css.gz",
+    "js/WorkshopMachine.c94a60e9.js",
+    "js/WorkshopMachine.c94a60e9.js.gz"
   ]
 }

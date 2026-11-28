@@ -1,5 +1,9 @@
 # WorkshopMachine -- historial de versiones
 
+## 1.20.2 -- 2026-11-28
+
+- fix: buttons, chips and tabs no longer show a framed shadow around them (the invisible touch area was drawing Vuetify's raise shadow)
+
 ## 1.20.1 -- 2026-11-27
 
 - the Apply taper button has the 40 px touch area
